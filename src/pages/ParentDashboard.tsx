@@ -191,36 +191,18 @@ const ParentDashboard = () => {
           <Button variant="ghost" size="icon" className="text-primary-foreground hover:bg-primary-foreground/10" onClick={handleLogout}>
             <LogOut className="h-5 w-5" />
           </Button>
-          <div className="flex gap-2">
-            <Button variant="ghost" size="icon" className="text-primary-foreground hover:bg-primary-foreground/10 relative">
-              <Bell className="h-5 w-5" />
-              {notifications.filter(n => !n.is_read).length > 0 && (
-                <span className="absolute top-1 right-1 w-2 h-2 bg-destructive rounded-full"></span>
-              )}
-            </Button>
-            <Button variant="ghost" size="icon" className="text-primary-foreground hover:bg-primary-foreground/10">
-              <User className="h-5 w-5" />
-            </Button>
-          </div>
         </div>
 
         <div className="text-center mb-4">
           <p className="text-primary-foreground/80 text-sm mb-1">أهلاً وسهلاً بك</p>
           <h1 className="text-2xl font-bold flex items-center justify-center gap-2">
             {student?.name}
-            <ChevronDown className="h-5 w-5" />
           </h1>
           <p className="text-primary-foreground/70 text-sm mt-1">{student?.grade}</p>
         </div>
 
         <Card className="bg-primary-foreground/10 backdrop-blur-sm border-primary-foreground/20 text-primary-foreground">
           <CardContent className="p-4">
-            <div className="flex items-center justify-between">
-              <div className="flex items-center gap-2">
-                <School className="h-5 w-5 text-accent" />
-                <span className="font-medium">مركز التعلم : نويل</span>
-              </div>
-            </div>
             <div className="mt-3 flex items-center gap-2 text-sm">
               <GraduationCap className="h-4 w-4 text-accent-foreground" />
               <span>الصف: {student?.grade}</span>

@@ -85,6 +85,8 @@ const Index = () => {
     }
   };
 
+
+
   const handleForgotPassword = () => {
     const whatsappUrl = `https://wa.me/201202104544?text=${encodeURIComponent('مرحباً، نسيت كلمة المرور الخاصة بي. اسمي: ')}`;
     window.open(whatsappUrl, '_blank');
